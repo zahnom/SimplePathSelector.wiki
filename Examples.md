@@ -1,4 +1,4 @@
-## Simple use case
+# Simple use case
 In this example we create a new path selector that will use some user input when available and otherwise `"C:\some\dir\"`. `UserInput` is part of the SimplePathSelector library and can be found at [`SimplePathSelector/SimplePathSelector/PathProviders/`](https://github.com/zahnom/SimplePathSelector/tree/master/SimplePathSelector/PathProviders).
 
 ```c#
